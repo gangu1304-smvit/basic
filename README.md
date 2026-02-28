@@ -1,2 +1,5 @@
 # basic
-this is my first Git repositary
+This is my first Git repositary.
+<br>
+Author - Gangothri.K.
+
